@@ -1,0 +1,2 @@
+Hello RAG!
+Line 2: UTF-8 check — café, naïve, résumé.
